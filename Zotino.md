@@ -1,5 +1,6 @@
 For official Zotino page, [click here](https://github.com/sinara-hw/Zotino/wiki)
 ## Overview
+Zotino as a 32 channel, 16 bit DAC with a ribbon cable output. Each set of 8 channels can be broken out onto a separate BNC adapter. 
 
 ## Specifications
 
