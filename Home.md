@@ -5,11 +5,10 @@ This Wiki along with the associated repository is aimed to give a basic introduc
 ## Hardware
 ### [Kasli](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/Kasli)
 
-### TTL EEM
+### [TTL Boards](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/TTL-Boards)
 
-### Urukul
+### [Sampler](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/Sampler)
 
-### Zotino
+### [Urukul](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/Urukul)
 
-### Sampler
-
+### [Zotino](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/Zotino)
