@@ -6,5 +6,5 @@ Kasli is an FPGA (field programmable gate array) carrier. This is the board from
 
 
 ## Code Examples
-#### LED_OnOffPulse.py
-#### LED_Parallel.py
+#### [LED_OnOffPulse.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/LED_OnOffPulse.py)
+#### [LED_Parallel.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/LED_Parallel.py)
