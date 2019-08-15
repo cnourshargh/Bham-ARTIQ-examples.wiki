@@ -1,6 +1,6 @@
 For official Zotino page, [click here](https://github.com/sinara-hw/Zotino/wiki)
 ## Overview
-Zotino as a 32 channel, 16 bit DAC with a ribbon cable output. Each set of 8 channels can be broken out onto a separate BNC adapter. 
+Zotino as a 32 channel, 16 bit DAC with a HD68 connector output. Each set of 8 channels can be broken out onto a separate BNC adapter. The board also has 8 user programmable LEDs.
 
 ## Specifications
 
