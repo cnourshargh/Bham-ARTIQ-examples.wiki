@@ -1,8 +1,9 @@
 # Kasli
 
 ## Overview
-Kasli is an FPGA (field programmable gate array) carrier. It is capable of controlling up to 12 EEMs (eurocard extension modules). It can act as either ARTIQ master or as a slave, connected to the master via DRTIO. [find good way of explaining these]
+Kasli is an FPGA (field programmable gate array) carrier. This is the board from which the rest of the Sinara device is controlled. It acts either as an ARTIQ master, or as a slave. As a master, the code is run on the FPGA and the Kasli board controlls all the other boards in its device and any connected devices. As a slave, it is controlled by a separate master via a DRTIO connector.
 
 ## Specifications
+
 
 ## Code Examples
