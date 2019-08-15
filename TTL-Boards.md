@@ -4,3 +4,6 @@ For official TTL board pages, [click here (BNC)](https://github.com/sinara-hw/DI
 ## Specifications
 
 ## Code Examples
+#### TTLout_OnOffPulse.py
+#### TTLin_SingleRead.py
+#### TTLin_Trigger.py
