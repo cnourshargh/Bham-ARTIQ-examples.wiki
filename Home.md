@@ -4,11 +4,16 @@ This Wiki along with the associated repository is aimed to give a basic introduc
 
 ## Boards
 ### [Kasli](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/Kasli)
+An FPGA carrier that controls all other boards in the device.
 
 ### [TTL Boards](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/TTL-Boards)
+A board with 8 digital input/output channels, either with BNC or SMA connectors.
 
 ### [Sampler](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/Sampler)
+An 8 channel ADC with BNC connectors.
 
 ### [Urukul](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/Urukul)
+A 4 channel DDS with SMA connectors. It has an additional SMA connector for an optional external clock.
 
 ### [Zotino](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/Zotino)
+A 32 channel DAC with a ribbon cable connector. 
