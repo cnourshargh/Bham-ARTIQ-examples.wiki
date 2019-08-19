@@ -3,8 +3,9 @@ For official Kasli page, [click here](https://github.com/sinara-hw/Kasli/wiki)
 Kasli is an FPGA (field programmable gate array) carrier. This is the board from which the rest of the Sinara device is controlled. It acts either as an ARTIQ master, or as a slave. As a master, the code is run on the FPGA and the Kasli board controlls all the other boards in its device and any connected devices. As a slave, it is controlled by a separate master via a DRTIO connector. We have not attempted using more than one Sinara device so have no experience using a Kasli in slave mode. 
 
 ## Specifications
-
+Kasli contains an internal 125MHz clock. It has an SMA input to recieve and external clock if desired, however this requires a change to the gateware. Kasli also has a USB connection for JTAG testing of the device, checking diagnostics, and flashing the FPGA.Each Kasli Board can support upto 12 EEMs. It also has 3 user controlled LEDs. 
 
 ## Code Examples
 #### [LED_OnOffPulse.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/LED_OnOffPulse.py)
+
 #### [LED_Parallel.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/LED_Parallel.py)
