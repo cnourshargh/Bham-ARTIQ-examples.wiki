@@ -14,4 +14,4 @@ An 8 channel ADC with BNC connectors.
 A 4 channel DDS with SMA connectors. It has an additional SMA connector for an optional external clock.
 
 ### [Zotino](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/Zotino)
-A 32 channel DAC with a ribbon cable connector. 
+A 32 channel DAC with a HD68 connector output. 
