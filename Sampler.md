@@ -7,5 +7,5 @@ The sampler has an analogue bandwidth(-6dB) of 200kHz with G = 1,10,100 and a ba
 #### [Sampler_SingleSample.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/Sampler_SingleSample.py)
 #### [Sampler_MultipleSamples.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/Sampler_MultipleSamples.py)
 
-##Schematics
+## Schematics
 [Click here for Sampler Schematic](https://github.com/sinara-hw/Sampler/releases/download/Sampler%2Fv2.2/Sampler.PDF)
