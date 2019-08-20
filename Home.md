@@ -2,7 +2,7 @@ This Wiki along with the associated repository is aimed to give a basic introduc
 
 ## Boards
 ### [Kasli](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/Kasli)
-An FPGA carrier that controls all other boards in the device.
+An FPGA carrier that controls all other boards in the Sinara device.
 
 ### [TTL Boards](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/TTL-Boards)
 A board with 8 digital input/output channels, either with BNC or SMA connectors.
