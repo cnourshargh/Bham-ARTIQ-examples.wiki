@@ -19,3 +19,11 @@ Code demonstrating "with parallel" and "with sequential" statements by pulsing L
 
 ## Schematic
 For Kasli Schematic, [click here](https://github.com/sinara-hw/Kasli/releases).
+
+## Content To be Looked into
+- External Clocking
+  - I think this required a change to gateware that we were not able to implement as we did not have access to a Xilinx compiler
+- UART/JTAG
+  - The micro usb port on the front of the Kasli controller can be used for monitoring diagnostics and flashing the FPGA however we have not had time to look into this
+- DRTIO between Sinara Devices
+  - As we only have one Sinara device we have been unable to look into this feature at all
