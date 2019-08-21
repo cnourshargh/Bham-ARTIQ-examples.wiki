@@ -7,7 +7,18 @@ Zotino has a voltage range of -10V to +10V. It is 16 bit so so has a resolution 
 
 ## Code Examples
 #### [Zotino_SingleWrite.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/Zotino_SingleWrite.py)
+Code demonstrating basic use of Zotino to output voltage
+- Writes voltage to DAC
+- Loads voltage to output channel
+
 #### [Zotino_RampOutput.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/Zotino_RampOutput.py)
+Code demonstrating how to output a ramp function on a Zotino channel. 
+This code produces a ramp between -10V and 10V in steps of 0.2V with a frequency of 1.28kHz.
+- Defines list of voltages (in machine units) for ramp
+- Loops the following until manually stopped (closing bash terminal or deleting experiment from queue in management system)
+  - Loops the following for all voltages in voltage list
+    - Writes voltage to DAC
+    - Loads voltage to output channel
 
 ## Schematic
 [CLick here for the Zotino Schematic](file:///C:/Users/RJN651/Downloads/Zotino.PDF)
