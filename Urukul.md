@@ -2,7 +2,7 @@ For official Urukul page, [click here](https://github.com/sinara-hw/Urukul/wiki)
 
 ## Overview
 Urukul is a 4 channel DDS based frequency synthesiser. It comes as one of 2 variations, either with an AD9910 or AD9912 DDS. My sinara device uses a AD9910 so The following will be in reference to that. It has a built in RAM in which sequences of amplitudes can be saved and run very quickly. We expected the same functionality for quickly ramping through frequencies however, we have not been able to implement this.  
-The Urukul board contains a CPLD(Complex Programmable Logic Device). This and the Urukul channel must be initialised separately before you can output to the channel. The code for initialising the CPLD can be found [here](https://m-labs.hk/artiq/manual-beta/core_drivers_reference.html#artiq.coredevice.urukul.CPLD.init) in the official ARTIQ docs.
+The Urukul board contains a CPLD (Complex Programmable Logic Device). This, and the Urukul channel, must be initialised separately before you can output to the channel. The code for initialising the CPLD can be found [here](https://m-labs.hk/artiq/manual-beta/core_drivers_reference.html#artiq.coredevice.urukul.CPLD.init) in the official ARTIQ docs.
 
 ## Specifications
 The Urukul board has an analogue bandwidth of 400MHz. It can provide 0.25Hz frequency resolution in the range 1MHz to 400MHz. The maximum output signals are about 2Vpp.
