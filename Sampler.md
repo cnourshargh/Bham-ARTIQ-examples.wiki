@@ -29,4 +29,4 @@ From management system, dataset can be plotted with following applet
 - ${artiq_applet}plot_xy samples
 
 ## Schematics
-[Click here for Sampler Schematic](https://github.com/sinara-hw/Sampler/releases/download/Sampler%2Fv2.2/Sampler.PDF)
+For Sampler Schematic, [click here](https://github.com/sinara-hw/Sampler/releases)
