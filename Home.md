@@ -20,3 +20,4 @@ An 8 channel ADC with BNC connectors.
 ## Content to be Looked into
 - SU-servo
   - With the right configuration of firmware and bitstreams, along with two EEM cables connecting the sampler and urukul, you can use the Sinara device as an intensity servo. We unfortunately do not have the correct configuration of firmware and bitstreams.
+  - For more information regarding the SU-servo, [see this forum](https://forum.m-labs.hk/d/19-suservo-sample-code/5)
