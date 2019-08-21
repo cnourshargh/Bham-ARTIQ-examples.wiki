@@ -21,4 +21,4 @@ This code produces a ramp between -10V and 10V in steps of 0.2V with a frequency
     - Loads voltage to output channel
 
 ## Schematic
-[CLick here for the Zotino Schematic](file:///C:/Users/RJN651/Downloads/Zotino.PDF)
+For the Zotino Schematic, [click here](https://github.com/sinara-hw/Zotino/releases)
