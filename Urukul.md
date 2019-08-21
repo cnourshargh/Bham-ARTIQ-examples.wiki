@@ -34,4 +34,4 @@ Code demonstrating how to take multiple inputs from the user in a single experim
 - Switches channel off
 
 ## Schematics
-[Click here for Urukul Schematics](https://github.com/sinara-hw/Urukul/releases/download/Urukul%2Fv1.3/Urukul_9910.PDF)
+For Urukul Schematics, [click here](https://github.com/sinara-hw/Urukul/releases)
