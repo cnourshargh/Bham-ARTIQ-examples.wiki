@@ -16,3 +16,7 @@ A 4 channel DDS with SMA connectors. It has an additional SMA connector for an o
 
 ### [Sampler](https://github.com/cnourshargh/Bham-ARTIQ-examples/wiki/Sampler)
 An 8 channel ADC with BNC connectors.
+
+## Content to be Looked into
+- SU-servo
+  - With the right configuration of firmware and bitstreams, along with two EEM cables connecting the sampler and urukul, you can use the Sinara device as an intensity servo. We unfortunately do not have the correct configuration of firmware and bitstreams.
