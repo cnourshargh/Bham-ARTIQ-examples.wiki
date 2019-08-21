@@ -7,8 +7,15 @@ Kasli contains an internal 125MHz clock. It has an SMA input to recieve and exte
 
 ## Code Examples
 #### [LED_OnOffPulse.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/LED_OnOffPulse.py)
+Code demonstrating basic use of an LED on the Kasli Board
+- Switch LED on
+- Switch LED off
+- Pulse LED
 
 #### [LED_Parallel.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/LED_Parallel.py)
+Code demonstrating "with parallel" and "with sequential" statements by pulsing LEDs on Kasli Board
+- Two parallel threads
+- One of the parallel threads has sequential code within it
 
 ## Schematic
 [Click here to view the Kasli Schematic](https://github.com/sinara-hw/Kasli/releases/download/v1.1.1/KASLI.PDF)
