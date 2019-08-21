@@ -45,4 +45,4 @@ For Urukul Schematics, [click here](https://github.com/sinara-hw/Urukul/releases
 - RAM Mode
   - The AD9910 chip has a built in RAM which can be used to change outputs on an urukul channel with rapid succession. While we have been able to make this work for varying amplitudes on a fixed frequency signal, we have not been able to achieve fast frequency scans which was our main aim with RAM mode
 - Phase control
-  - 
+  - There are phase differences present between different Urukul channels. The phase different varies with the frequency being output. We have not had time to characterise the frequency dependence of the phase difference and therefore can't achieve phase control between Urukul channels 
