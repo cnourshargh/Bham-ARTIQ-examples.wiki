@@ -18,4 +18,4 @@ Code demonstrating "with parallel" and "with sequential" statements by pulsing L
 - One of the parallel threads has sequential code within it
 
 ## Schematic
-[Click here to view the Kasli Schematic](https://github.com/sinara-hw/Kasli/releases/download/v1.1.1/KASLI.PDF)
+For Kasli Schematic, [click here](https://github.com/sinara-hw/Kasli/releases).
