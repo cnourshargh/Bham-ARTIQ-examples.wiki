@@ -5,8 +5,33 @@ Urukul is a 4 channel DDS based frequency synthesiser. It comes as one of 2 vari
 The Urukul board has an analogue bandwidth of 400MHz. It can provide 0.25Hz frequency resolution in the range 1MHz to 400MHz. The maximum output signals are about 2Vpp.
 ## Code Examples
 #### [Urukul_SingleOutput.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/Urukul_SingleOutput.py)
+Code demonstrating basic use of Urukul to output fixed frequency and amplitude waveform
+- Sets frequency, amplitude, and channel attenuation as variables
+- Switches channel on
+- Writes  amplitude and frequency to urukul
+- Switches channel off
+
 #### [Urukul_GUI_Frequency_Input.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/Urukul_GUI_FrequencyInput.py)
+Code demostrating basic use of management system for taking inputs from user, by allowing user to input frequency
+- Takes frequency input (in MHz) in build and saves it as an attribute
+- Sets amplitude and channel attenuation as variables
+- Switches channel on
+- Writes  amplitude and frequency to urukul
+- Switches channel off
+
 #### [Urukul_GUI_AmpAttFreqInput.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/Urukul_GUI_AmpAttFreqInput.py)
+Code demonstrating how to take multiple inputs from the user in a single experiment
+- User inputs:
+  - Frequency (in MHz)
+  - Amplitude (as amplitude scale factor, so between 0 and 1)
+  - Attenuation (in dB, between 0 and 31.5)
+  - Pulse duration (in seconds)
+- Sets above as attributes
+- Writes attenuation to channel
+- Switches Channel on
+- Writes amplitude and frequency to urukul
+- Waits specified duration
+- Switches channel off
 
 ## Schematics
 [Click here for Urukul Schematics](https://github.com/sinara-hw/Urukul/releases/download/Urukul%2Fv1.3/Urukul_9910.PDF)
