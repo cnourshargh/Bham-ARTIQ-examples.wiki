@@ -23,5 +23,5 @@ Code demonstrating basic use of TTL input channel as Trigger
   - Timing is deterministic between input and output
 
 ## Schematics
-[Click here for schematic of BNC TTL EEM](https://github.com/sinara-hw/DIO_BNC/releases/download/DIO_BNC%2Fv1.3/DIO_BNC.PDF)  
-[Click here for schematic of SMA TTL EEM](https://github.com/sinara-hw/DIO_SMA/releases/download/v1.1/DIO-SMA.PDF)
+For schematic of BNC TTL EEM, [click here](https://github.com/sinara-hw/DIO_BNC/releases)  
+For schematic of SMA TTL EEM, [click here](https://github.com/sinara-hw/DIO_SMA/releases)
