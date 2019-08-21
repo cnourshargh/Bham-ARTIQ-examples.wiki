@@ -1,8 +1,11 @@
 For official Urukul page, [click here](https://github.com/sinara-hw/Urukul/wiki)
+
 ## Overview
 Urukul is a 4 channel DDS based frequency synthesiser. It comes as one of 2 variations, either with an AD9910 or AD9912 DDS. My sinara device uses a AD9910 so The following will be in reference to that. It has a built in RAM in which sequences of amplitudes can be saved and run very quickly. We expected the same functionality for quickly ramping through frequencies however, we have not been able to implement this. 
+
 ## Specifications
 The Urukul board has an analogue bandwidth of 400MHz. It can provide 0.25Hz frequency resolution in the range 1MHz to 400MHz. The maximum output signals are about 2Vpp.
+
 ## Code Examples
 #### [Urukul_SingleOutput.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/Urukul_SingleOutput.py)
 Code demonstrating basic use of Urukul to output fixed frequency and amplitude waveform
@@ -37,3 +40,9 @@ Code demonstrating how to take multiple inputs from the user in a single experim
 For Urukul Schematics, [click here](https://github.com/sinara-hw/Urukul/releases)
 
 ## Content to be Looked into
+- External clocking
+  - Urukul boards have an SMA connection for receiving an external clock however we did have not had time to properly look into this. It definitely requires a change to the device db but beyond that I'm not sure
+- RAM Mode
+  - The AD9910 chip has a built in RAM which can be used to change outputs on an urukul channel with rapid succession. While we have been able to make this work for varying amplitudes on a fixed frequency signal, we have not been able to achieve fast frequency scans which was our main aim with RAM mode
+- Phase control
+  - 
