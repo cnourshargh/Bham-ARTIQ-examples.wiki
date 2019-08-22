@@ -3,7 +3,7 @@ This Wiki, along with the associated repository, was produced in August 2019 by 
 ## Advice for Beginners
 This Wiki has no information about installing ARTIQ. If you still need to do this I would recommend reading [this section](https://m-labs.hk/artiq/manual-beta/installing.html) of the ARTIQ documentation. 
 
-Prior to trying to use the ARTIQ device I would recommend reading the [Real Time Concepts](https://m-labs.hk/artiq/manual-beta/rtio.html) of the ARTIQ docs as these give a detailed explanation of some of the problems you'll potentially run into when starting to write and run ARTIQ code. 
+Prior to trying to use the ARTIQ device I would recommend reading the [Real Time Concepts Page](https://m-labs.hk/artiq/manual-beta/rtio.html) of the ARTIQ docs as these give a detailed explanation of some of the problems you'll potentially run into when starting to write and run ARTIQ code. 
 
 When you're ready to start looking at code, the [LED_On_Off_Pulse.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/LED_OnOffPulse.py) and [LED_Parallel.py](https://github.com/cnourshargh/Bham-ARTIQ-examples/blob/master/LED_Parallel.py) code are the simplest pieces of code to try running. They use the LEDs on the Kasli board. The [introduction to the core language](https://m-labs.hk/artiq/manual-beta/getting_started_core.html) section of the ARTIQ docs is more of a tutorial format to help get up and running. 
 
