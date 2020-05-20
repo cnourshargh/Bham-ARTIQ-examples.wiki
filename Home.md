@@ -1,6 +1,9 @@
 This Wiki, along with the associated repository, was produced in August 2019 by Camron Nourshargh and Rustin Nourshargh while working in the Atom Interferometry Group at Birmingham University. It was produced as a summer project, the main goals of which were to gain a better understanding of how to use ARTIQ, and to produce example code and documentation to introduce beginners to the Sinara Device. Most of the Hardware details have been extracted from the [Official Sinara Hardware Wiki](https://github.com/sinara-hw/meta/wiki). We had hoped to merge this documentation with the [Official ARTIQ Docs](https://m-labs.hk/artiq/manual-beta/), however this was not possible due to the timescale over which this project occurred. The code in this repository has not been Flake8 formatted. It has only been tested on a single Sinara device, the device db for which can be found in the repository. 
 
 ## Advice for Beginners
+Proficiency with git and python are both required. Software carpentries provide an introduction to these. (https://bham-carpentries.github.io/shell-novice/), (https://bham-carpentries.github.io/git-novice/), (https://bham-carpentries.github.io/python-novice-inflammation/)
+
+
 This Wiki has no information about installing ARTIQ. If you still need to do this I would recommend reading [this section](https://m-labs.hk/artiq/manual-beta/installing.html) of the ARTIQ documentation. 
 
 Prior to trying to use the ARTIQ device I would recommend reading the [Real Time Concepts Page](https://m-labs.hk/artiq/manual-beta/rtio.html) of the ARTIQ docs as these give a detailed explanation of some of the problems you'll potentially run into when starting to write and run ARTIQ code. 
